@@ -62,3 +62,18 @@ There are no published prices on this page because the quote depends on your dat
 - WhatsApp: +212 701 664 704
 
 Send your date and route on WhatsApp or through the website, and you will receive a written quote for your private driver in Casablanca, your day trip to Rabat or Marrakech, or your CMN airport pickup.
+
+
+## More Casablanca guides
+
+**Book this tour:** [Private Casablanca tours and day trips with Casablanca Guided Tours](https://www.casablancaguidedtours.com/tours)
+
+More guides from Casablanca Guided Tours:
+
+- [Casablanca layover tour guide](https://casablancaguidedtours.github.io/casablanca-layover-tour-guide/)
+- [Casablanca shore excursion guide](https://casablancaguidedtours.github.io/casablanca-shore-excursion-guide/)
+- [Casablanca shore excursion planner](https://casablancaguidedtours.github.io/casablanca-shore-excursion-planner/)
+- [Casablanca airport transfer guide](https://casablancaguidedtours.github.io/casablanca-airport-transfer-guide/)
+- [Hassan II Mosque guide](https://casablancaguidedtours.github.io/casablanca-hassan-ii-mosque-guide/)
+- [Casablanca family tour guide](https://casablancaguidedtours.github.io/casablanca-family-tour-guide/)
+- [Casablanca honeymoon tour guide](https://casablancaguidedtours.github.io/casablanca-honeymoon-tour-guide/)
